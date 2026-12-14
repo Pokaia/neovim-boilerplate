@@ -142,10 +142,10 @@ return {
     end
   },
 
-  -- Symbols-outline {{{
+  -- Outline (successor to symbols-outline.nvim) {{{
   {
-    'simrat39/symbols-outline.nvim',
-    lazy = false,
+    'hedyhli/outline.nvim',
+    cmd = { 'Outline', 'OutlineOpen' },
     config = function()
       require "extensions.symbols"
     end

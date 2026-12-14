@@ -38,7 +38,7 @@ nm('<leader>v', '<cmd>Neotree toggle<CR>')                                      
 nm('<F9>' ,'<cmd>noh<cr>')
 
 -- symbol list
-nm('<leader>s', '<cmd>SymbolsOutline<cr>')
+nm('<leader>s', '<cmd>Outline<cr>')
 
 -- tagbar
 nm('<leader>t', '<cmd>TagbarToggle<cr>')
